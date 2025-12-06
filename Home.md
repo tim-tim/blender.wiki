@@ -1,1 +1,1 @@
-Welcome to the blender wiki!
+Учебные материалы по предмету "Основы 3D-графики в Blender".
